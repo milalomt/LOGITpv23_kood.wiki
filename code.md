@@ -37,3 +37,21 @@
 #kommid=int(input())
 #kokku-=kommid
 #print("Nüüd kokku on",kokku,)
+
+
+
+
+#from math import *
+#from random import *
+#from xml.etree.ElementTree import PI
+#u=float(input("Ümbermõõt:  ")) #L=pi*d
+#d=round(u/pi,2)
+#print("Läbimõõt =",d)
+
+
+
+from math import sqrt
+a=float(input("pikkus:  "))
+b=float(input("laius:  "))
+d=sqrt(a**2+b**2)
+print("Diagonaal=" ,d,"m")
